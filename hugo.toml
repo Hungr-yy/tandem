@@ -1,0 +1,32 @@
+baseURL = 'https://Hungr-yy.github.io/tandem/'
+locale = 'en'
+title = 'tandem'
+disableKinds = ['taxonomy', 'term', 'RSS', 'sitemap', '404']
+enableRobotsTXT = false
+
+[outputs]
+  home = ['HTML']
+
+[module]
+  [[module.imports]]
+    path = 'github.com/nunocoracao/blowfish/v3'
+
+[params]
+  description = 'Movies'
+  defaultAppearance = 'dark'
+  autoSwitchAppearance = false
+  colorScheme = 'blowfish'
+  enableSearch = false
+  enableCodeCopy = false
+  disableImageZoom = true
+  enableStyledScrollbar = false
+  [params.header]
+    layout = 'basic'
+  [params.homepage]
+    layout = 'custom'
+    showRecent = false
+  [params.footer]
+    showScrollToTop = false
+    showAppearanceSwitcher = false
+    showThemeAttribution = false
+    showCopyright = false

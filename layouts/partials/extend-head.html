@@ -1,0 +1,4 @@
+{{ $script := resources.Get "js/watch.js" | minify | fingerprint }}
+<script defer src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>
+<link rel="license" href="{{ "licenses/Jellyfin-GPL-2.0.txt" | relURL }}">
+<link rel="alternate" type="application/gzip" title="Corresponding source" href="{{ "source/tandem-source.tar.gz" | relURL }}">

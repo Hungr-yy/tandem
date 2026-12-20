@@ -1,0 +1,9 @@
+{{- /* Empty URLs disable an action; reject invalid configured endpoints at build time. */ -}}
+{{- $url := strings.TrimSpace (. | default "") -}}
+{{- if $url -}}
+  {{- $parsed := urls.Parse $url -}}
+  {{- if or (not (in (slice "http" "https") $parsed.Scheme)) (not $parsed.Host) -}}
+    {{- errorf "Media URLs must be absolute HTTP(S) URLs; got %q" $url -}}
+  {{- end -}}
+{{- end -}}
+{{- return $url -}}

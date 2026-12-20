@@ -1,0 +1,5 @@
+<div class="itemsContainer vertical-wrap movie-shelf">
+  {{ range $index, $movie := hugo.Data.movies }}
+    {{ partial "movie-card.html" (dict "movie" $movie "index" $index) }}
+  {{ end }}
+</div>

@@ -1,0 +1,55 @@
+{{- /*
+  Adapted from Jellyfin Web v10.10.7 cardBuilder.js (GPL-2.0), commit
+  f4b8aa0ed4c5b571a3a6cc3bb027bb8ecebe5b68. Modified 2026-12-20:
+  preserve cardBox/cardScalable/poster/outer-footer structure in Hugo;
+  replace server-bound actions with native URL sharing and downloads.
+  See LICENSE and THIRD_PARTY_NOTICES.md.
+*/ -}}
+{{- $movie := .movie -}}
+{{- $id := printf "movie-%d" .index -}}
+{{- $mediaURL := partial "media-url.html" $movie.mediaURL -}}
+{{- $downloadURL := partial "media-url.html" $movie.downloadURL -}}
+<article class="card portraitCard" aria-labelledby="{{ $id }}-title">
+  <div class="cardBox">
+    <div class="cardScalable">
+      <div class="cardPadder cardPadder-portrait"></div>
+      <div class="cardImageContainer cardContent cardContent-shadow">
+        <img class="cardImage" src="{{ $movie.poster | relURL }}" alt="{{ $movie.posterAlt }}" width="800" height="1200" fetchpriority="high">
+      </div>
+    </div>
+    <h1 class="cardText cardText-first" id="{{ $id }}-title" title="{{ $movie.title }}"><bdi>{{ $movie.title }}</bdi></h1>
+    <p class="cardText cardText-secondary">
+      <time datetime="PT{{ $movie.runtimeMinutes }}M">{{ $hours := div (int $movie.runtimeMinutes) 60 }}{{ $minutes := mod (int $movie.runtimeMinutes) 60 }}{{ if $hours }}{{ $hours }}h {{ end }}{{ $minutes }}m</time>
+    </p>
+    <div class="cardActions">
+      {{ if $mediaURL }}
+        <details class="watch-share" data-watch-share>
+          <summary class="emby-button block button-submit">Watch together</summary>
+          <div class="share-panel">
+            <p class="share-status" role="status" aria-live="polite">Use this URL in Syncplay + VLC.</p>
+            <label class="visually-hidden" for="{{ $id }}-url">Media URL for {{ $movie.title }}</label>
+            <input id="{{ $id }}-url" class="emby-input media-url" type="text" value="{{ $mediaURL }}" readonly spellcheck="false" autocomplete="off">
+          </div>
+        </details>
+      {{ else }}
+        <button class="emby-button block button-submit" type="button" disabled aria-describedby="{{ $id }}-availability">Watch together</button>
+      {{ end }}
+      {{ if $downloadURL }}
+        <a class="emby-button block raised" href="{{ $downloadURL }}" download>Download for later</a>
+      {{ else }}
+        <button class="emby-button block raised" type="button" disabled aria-describedby="{{ $id }}-availability">Download for later</button>
+      {{ end }}
+    </div>
+    {{ if or (not $mediaURL) (not $downloadURL) }}
+      <p class="availability" id="{{ $id }}-availability">
+        {{- if and (not $mediaURL) (not $downloadURL) -}}
+          Media not available yet.
+        {{- else if not $mediaURL -}}
+          Watch link not available yet.
+        {{- else -}}
+          Download not available yet.
+        {{- end -}}
+      </p>
+    {{ end }}
+  </div>
+</article>

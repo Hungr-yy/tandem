@@ -1,0 +1,190 @@
+/*!
+ * Adapted from Jellyfin Web v10.10.7, commit
+ * f4b8aa0ed4c5b571a3a6cc3bb027bb8ecebe5b68 (GPL-2.0).
+ * Sources: src/components/cardbuilder/card.scss;
+ * src/themes/dark/theme.css; src/elements/emby-button/emby-button.scss;
+ * src/elements/emby-input/emby-input.scss; src/styles/fonts.noto.scss;
+ * src/styles/site.scss.
+ * Modified 2026-12-20: retain portrait cards and dark controls for a static
+ * Hugo shelf; use a semantic image, responsive fixed card width, 16px base,
+ * native URL disclosure and accessible focus. Omit client/API/TV behavior.
+ * See LICENSE and THIRD_PARTY_NOTICES.md for license and source details.
+ */
+
+/* Page shell adapted from Jellyfin's dark theme and font styles. */
+html,
+body {
+  background-color: #101010;
+  color: rgba(255, 255, 255, 0.8);
+  color-scheme: dark;
+  font-family: "Noto Sans", "Noto Sans HK", "Noto Sans JP", "Noto Sans KR", "Noto Sans SC", "Noto Sans TC", sans-serif;
+}
+body {
+  max-width: none;
+  min-height: 100vh;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  font-size: 1rem;
+  line-height: 1.35;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* card.scss: card, container, scalable poster and outer footer rules. */
+.card {
+  border: 0;
+  font-size: inherit;
+  font-family: inherit;
+  text-transform: none;
+  background: none;
+  margin: 0;
+  padding: 0;
+  display: block;
+  color: inherit;
+  contain: layout style;
+  flex-shrink: 0;
+  font-weight: inherit;
+}
+.itemsContainer { display: flex; }
+.vertical-wrap { flex-direction: row; flex-wrap: wrap; }
+.cardBox {
+  padding: 0;
+  margin: 0.6em;
+  transition: none;
+  border: 0 solid transparent;
+}
+.cardScalable { position: relative; contain: layout style; }
+.cardPadder-portrait { padding-bottom: 150%; contain: strict; }
+.cardPadder { position: relative; }
+.cardImageContainer {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  border-radius: 0.2em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: inherit;
+  text-decoration: none;
+}
+.cardScalable .cardImageContainer { height: 100%; width: 100%; contain: strict; }
+.cardContent {
+  overflow: hidden;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 0.2em;
+  display: block;
+  margin: 0;
+  border: 0;
+  padding: 0;
+  color: inherit;
+  width: 100%;
+  height: 100%;
+  contain: strict;
+}
+.cardBox .cardPadder { border-radius: 0.2em; background-color: #242424; }
+.cardContent-shadow,
+.cardBox .cardPadder { box-shadow: 0 0.0725em 0.29em 0 rgba(0, 0, 0, 0.37); }
+.cardImage { display: block; width: 100%; height: 100%; object-fit: cover; }
+.cardText {
+  padding: 0.06em 0.5em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: start;
+  margin: 0;
+  font-size: inherit;
+  font-weight: inherit;
+}
+.cardText-secondary { font-size: 86%; color: rgba(255, 255, 255, 0.5); }
+.cardText-first { padding-top: 0.24em; }
+
+/* emby-button.scss and dark/theme.css: native Jellyfin button treatment. */
+.emby-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  margin: 0.3em;
+  text-align: center;
+  font-size: inherit;
+  font-family: inherit;
+  color: inherit;
+  user-select: none;
+  cursor: pointer;
+  z-index: 0;
+  padding: 0.9em 1em;
+  vertical-align: middle;
+  border: 0;
+  border-radius: 0.2em;
+  font-weight: 600;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  text-decoration: none;
+  line-height: 1.35;
+  transform-origin: center;
+  transition: 0.2s;
+}
+.emby-button.block {
+  display: block;
+  align-items: center;
+  justify-content: center;
+  margin: 0.25em 0;
+  width: 100%;
+}
+.raised { background: #303030; color: rgba(255, 255, 255, 0.87); }
+.raised:focus { background: #383838; }
+.button-submit { background: #00a4dc; color: #fff; }
+.button-submit:focus { background: #0cb0e8; color: #fff; }
+
+/* emby-input.scss and dark/theme.css: the selectable media URL. */
+.emby-input {
+  display: block;
+  margin: 0;
+  font-family: inherit;
+  font-weight: inherit;
+  padding: 0.4em 0.25em;
+  font-size: 110%;
+  box-sizing: border-box;
+  width: 100%;
+  color: inherit;
+  background: #292929;
+  border: 0.16em solid #292929;
+  border-radius: 0.2em;
+}
+.emby-input:focus { border-color: #00a4dc; }
+
+/* Small static-page adaptations; no application navigation or playback UI. */
+.movie-shelf { padding: 1.4rem; }
+.portraitCard { width: 16.2rem; max-width: 100%; }
+.cardActions { margin-top: 0.75rem; }
+.emby-button { min-height: 44px; }
+.emby-button:disabled { opacity: 0.5; cursor: default; }
+.watch-share > summary { list-style: none; }
+.watch-share > summary::-webkit-details-marker { display: none; }
+.share-panel { padding: 0.5rem 0; }
+.share-status,
+.availability { margin: 0.5rem 0; font-size: 0.875rem; color: #999; }
+.media-url { min-width: 0; }
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+input:focus-visible { outline: 2px solid #00a4dc; outline-offset: 3px; }
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+@media (max-width: 400px) { .movie-shelf { padding: 0.65rem; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+}

@@ -1,0 +1,9 @@
+# One place to edit the shelf. Poster paths are relative to static/.
+# Leave either URL empty until that action has a real HTTP(S) media endpoint.
+# Metadata: https://en.wikipedia.org/wiki/Pok%C3%A9mon_4Ever (75-minute Japanese release).
+- title: "Pokémon 4Ever"
+  runtimeMinutes: 75
+  poster: "images/pokemon-4ever.jpg"
+  posterAlt: "Pokémon 4Ever Japanese theatrical poster featuring Celebi, Suicune and Pikachu."
+  mediaURL: ""
+  downloadURL: ""

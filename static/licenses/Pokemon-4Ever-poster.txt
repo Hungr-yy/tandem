@@ -1,0 +1,22 @@
+Pokémon 4Ever — Japanese theatrical poster
+
+Local file: images/pokemon-4ever.jpg
+Dimensions: 263 × 378 pixels (unchanged source JPEG)
+Retrieved: 2026-12-20
+
+Source file page:
+https://en.wikipedia.org/wiki/File:Pokemon-4ever-poster.jpg
+
+Image:
+https://upload.wikimedia.org/wikipedia/en/3/37/Pokemon-4ever-poster.jpg
+
+Original source listed on the Wikipedia file page:
+http://blog.livedoor.jp/pokesenn/archives/15721438.html
+
+This is copyrighted, non-free film-poster artwork. Wikipedia identifies the
+copyright holder as the distributor, publisher, or graphic artist; no free
+license is granted. Wikipedia's fair-use rationale applies to its own article.
+The poster is not covered by this repository's GPL-2.0 or MIT code licenses.
+
+Used as the user-requested visual placeholder identifying Pokémon 4Ever.
+No movie media, playback URL, or download URL is supplied.
