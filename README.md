@@ -43,9 +43,9 @@ Set the repository's Pages source to **GitHub Actions**. To publish a change, pu
 
 ## Decorative text art
 
-The title is plain text in the site's existing font stack. The coloured background at the bottom cycles through 13 Pokémon text drawings supplied by the site owner. The classic beveled **next art** button advances on click, with no autoplay. The first drawing remains visible without JavaScript.
+The title uses self-hosted Cinzel Decorative Regular. The fixed background near the bottom cycles through 13 Pokémon text drawings supplied by the site owner. Movie cards can cover the artwork as the library grows; the art reserves no space in the grid. The classic beveled **next art** button stays above the cards and advances on click, with no autoplay. The first drawing remains visible without JavaScript.
 
-The UTF-8 source files are `assets/text-art/art-01.txt` through `art-13.txt`; `data/ascii_scenes.json` controls the carousel. Preserve the supplied Unicode characters, including Braille patterns, spacing, signatures and line breaks. Hugo renders escaped text inside `<pre>`, with colour applied through CSS. The decorative artwork is hidden from screen readers, while the button announces the selected drawing.
+The UTF-8 source files are `assets/text-art/art-01.txt` through `art-13.txt`; `data/ascii_scenes.json` controls the carousel. Each drawing uses a base `tone` and one `accent`, with `accents` listing `[row, start, end]` character ranges (zero-based, end exclusive). The `reference` links record the official Pokémon artwork used to check feature colours. Preserve the supplied Unicode characters, including Braille patterns, spacing, signatures and line breaks. Hugo wraps accented characters in escaped spans inside `<pre>` without changing the text. Each complete drawing scales to fit its background space without an art scrollbar. The decorative artwork is hidden from screen readers, while the button announces the selected drawing.
 
 The original authors and sources were not specified. Provenance is recorded in `static/licenses/Pokemon-Text-Art.txt`; the artwork is excluded from the frontend code's GPL/MIT licenses.
 

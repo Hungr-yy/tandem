@@ -33,6 +33,10 @@ The theme is imported as a pinned Hugo module. Its base layout, head, compiled C
 
 These notices are also copied into the generated site. No KaTeX, Mermaid, Chart.js, Fuse, image-zoom or Jellyfin client library is loaded by this homepage.
 
+## Cinzel Decorative
+
+The title uses **Cinzel Decorative Regular 400**, font version 1.002, copyright 2012 Natanael Gama. The unmodified [Google Fonts Latin WOFF2](https://fonts.gstatic.com/s/cinzeldecorative/v19/daaCSScvJGqLYhG8nNt8KPPswUAPni7TTMw.woff2) is self-hosted at `static/fonts/cinzel-decorative-latin.woff2`. It is licensed under the SIL Open Font License 1.1, with the reserved font name “Cinzel”; the complete [upstream license](https://github.com/google/fonts/blob/5d2cc6c36247e1cc7077899a7f12eb92471a7d00/ofl/cinzeldecorative/OFL.txt) is retained in `static/licenses/Cinzel-Decorative-OFL.txt`.
+
 ## DejaVu Sans
 
 `static/fonts/pokemon-braille.woff2` is a subset of [DejaVu Sans](https://dejavu-fonts.github.io/) containing the Unicode Braille range U+2800–U+28FF. It provides consistent fixed-width Braille glyphs across browsers without substituting any artwork characters. The upstream font copyright and license notices are retained in [static/licenses/DejaVu-Fonts.txt](static/licenses/DejaVu-Fonts.txt).

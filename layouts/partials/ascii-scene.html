@@ -1,2 +1,23 @@
-{{- /* Render the supplied UTF-8 text unchanged; HTML escaping stays enabled. */ -}}
-<pre class="pokemon-ascii ascii-tone-{{ .tone }}">{{ (resources.Get .file).Content }}</pre>
+{{- /* Accent ranges address Unicode characters, never bytes. Keep text and newlines intact. */ -}}
+{{- $scene := . -}}
+{{- $art := (resources.Get $scene.file).Content -}}
+<pre class="pokemon-ascii ascii-tone-{{ $scene.tone }}">{{- range $row, $line := split $art "\n" -}}
+  {{- if $row -}}{{ "\n" }}{{- end -}}
+  {{- $run := "" -}}
+  {{- $previousAccent := false -}}
+  {{- range $column, $character := split $line "" -}}
+    {{- $accent := false -}}
+    {{- range $scene.accents -}}
+      {{- if and (eq $row (int (index . 0))) (ge $column (int (index . 1))) (lt $column (int (index . 2))) -}}
+        {{- $accent = true -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if and $run (ne $accent $previousAccent) -}}
+      {{- if $previousAccent -}}<span class="ascii-tone-{{ $scene.accent }}">{{ $run }}</span>{{- else -}}{{ $run }}{{- end -}}
+      {{- $run = "" -}}
+    {{- end -}}
+    {{- $run = print $run $character -}}
+    {{- $previousAccent = $accent -}}
+  {{- end -}}
+  {{- if $previousAccent -}}<span class="ascii-tone-{{ $scene.accent }}">{{ $run }}</span>{{- else -}}{{ $run }}{{- end -}}
+{{- end -}}</pre>

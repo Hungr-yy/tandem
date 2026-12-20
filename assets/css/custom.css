@@ -158,18 +158,28 @@ body {
 .emby-input:focus { border-color: #00a4dc; }
 
 /* Small static-page adaptations; no application navigation or playback UI. */
+@font-face {
+  font-family: "Cinzel Decorative";
+  src: url("../fonts/cinzel-decorative-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+header { position: relative; z-index: 1; }
 .site-title-wrap { padding: 1.4rem 2rem 0; }
 .site-title {
   display: inline-block;
   color: rgba(255, 255, 255, 0.9);
+  font-family: "Cinzel Decorative", serif;
   font-size: 1.75rem;
-  font-weight: 600;
-  letter-spacing: -0.055em;
+  font-weight: 400;
+  letter-spacing: 0;
   line-height: 1.2;
   text-decoration: none;
 }
 .movie-shelf { padding: 1.4rem; }
-.portraitCard { width: 16.2rem; max-width: 100%; }
+.portraitCard { position: relative; z-index: 1; width: 16.2rem; max-width: 100%; }
+.portraitCard .cardBox { background: #101010; }
 .cardActions { margin-top: 0.75rem; }
 .emby-button { min-height: 44px; }
 .emby-button:disabled { opacity: 0.5; cursor: default; }
@@ -180,10 +190,7 @@ body {
 .availability { margin: 0.5rem 0; font-size: 0.875rem; color: #999; }
 .media-url { min-width: 0; }
 .pokemon-background {
-  flex-shrink: 0;
-  margin-top: 1rem;
-  padding: 1rem 2rem 1.25rem;
-  overflow: hidden;
+  pointer-events: none;
 }
 /* Bundled Braille glyphs keep every pasted column the same width on all systems. */
 @font-face {
@@ -194,8 +201,17 @@ body {
   font-display: swap;
   unicode-range: U+2800-28FF;
 }
-.pokemon-gallery { width: min(100%, 32.5rem); margin-left: auto; }
-.pokemon-scenes { position: relative; height: clamp(16rem, 65vw, 22rem); overflow: auto; }
+.pokemon-scenes {
+  position: fixed;
+  right: 2rem;
+  bottom: 4.5rem;
+  z-index: 0;
+  width: min(calc(100% - 4rem), 32.5rem);
+  height: clamp(16rem, 65vw, 22rem);
+  max-height: calc(100vh - 5.5rem);
+  max-height: calc(100svh - 5.5rem);
+  overflow: hidden;
+}
 .ascii-scene { position: absolute; inset: 0; }
 .ascii-scene[hidden] { display: none; }
 .pokemon-ascii {
@@ -223,20 +239,30 @@ body {
   transform-origin: bottom right;
   tab-size: 4;
 }
-.ascii-tone-sky { color: #82a8bf; }
 .ascii-tone-pikachu { color: #d6b854; }
 .ascii-tone-eevee { color: #c49a70; }
-.ascii-tone-cream { color: #c7b995; }
+.ascii-tone-cream { color: #e6d9b7; }
 .ascii-tone-pink { color: #d39bb8; }
 .ascii-tone-purple { color: #a78acb; }
 .ascii-tone-lavender { color: #b7a6d1; }
 .ascii-tone-green { color: #8bbca1; }
+.ascii-tone-dark-green { color: #62955a; }
+.ascii-tone-tan { color: #bc9671; }
+.ascii-tone-red { color: #dc5960; }
+.ascii-tone-blue { color: #6d9bc7; }
+.ascii-tone-gray { color: #bab8c1; }
+.ascii-tone-black { color: #3f4247; }
 .ascii-next {
+  position: fixed;
+  right: 2rem;
+  bottom: 1.25rem;
+  z-index: 2;
   display: block;
+  pointer-events: auto;
   appearance: auto;
   color-scheme: light;
   min-height: 30px;
-  margin: 0.5rem 0 0 auto;
+  margin: 0;
   padding: 3px 10px;
   border: 2px outset #eeeeee;
   border-radius: 0;
@@ -249,8 +275,8 @@ body {
 .ascii-next[hidden] { display: none; }
 @media (pointer: coarse) { .ascii-next { min-height: 44px; } }
 @media (max-width: 600px) {
-  .pokemon-background { margin-top: 0; padding-inline: 1rem; }
-  .pokemon-gallery { margin-inline: auto; }
+  .pokemon-scenes { right: 1rem; width: calc(100% - 2rem); }
+  .ascii-next { right: 1rem; }
 }
 a:focus-visible,
 button:focus-visible,

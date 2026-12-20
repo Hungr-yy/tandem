@@ -2,66 +2,259 @@
   {
     "name": "Artwork 1",
     "file": "text-art/art-01.txt",
-    "tone": "pikachu"
+    "tone": "pikachu",
+    "accent": "red",
+    "accents": [
+      [8, 4, 8],
+      [8, 19, 23],
+      [9, 4, 8],
+      [9, 19, 23]
+    ],
+    "reference": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/025.png"
   },
   {
     "name": "Artwork 2",
     "file": "text-art/art-02.txt",
-    "tone": "pink"
+    "tone": "pink",
+    "accent": "blue",
+    "accents": [
+      [6, 4, 7],
+      [7, 4, 7]
+    ],
+    "reference": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/151.png"
   },
   {
     "name": "Artwork 3",
     "file": "text-art/art-03.txt",
-    "tone": "pikachu"
+    "tone": "pikachu",
+    "accent": "red",
+    "accents": [
+      [4, 21, 28],
+      [5, 21, 29],
+      [6, 4, 6],
+      [6, 21, 28],
+      [7, 1, 6],
+      [7, 23, 26],
+      [8, 1, 7],
+      [9, 3, 6],
+      [14, 5, 8],
+      [15, 4, 9],
+      [15, 23, 28],
+      [16, 5, 9],
+      [16, 23, 28],
+      [17, 23, 28],
+      [19, 38, 44],
+      [20, 38, 46],
+      [21, 38, 46],
+      [22, 13, 21],
+      [22, 36, 38],
+      [23, 13, 21],
+      [24, 14, 21],
+      [25, 16, 20]
+    ],
+    "reference": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/025.png"
   },
   {
     "name": "Artwork 4",
     "file": "text-art/art-04.txt",
-    "tone": "purple"
+    "tone": "purple",
+    "accent": "red",
+    "accents": [
+      [5, 8, 10],
+      [6, 7, 11],
+      [6, 19, 20],
+      [7, 7, 11],
+      [7, 15, 19],
+      [8, 8, 11],
+      [8, 13, 19],
+      [9, 14, 18]
+    ],
+    "reference": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/094.png"
   },
   {
     "name": "Artwork 5",
     "file": "text-art/art-05.txt",
-    "tone": "cream"
+    "tone": "cream",
+    "accent": "black",
+    "accents": [
+      [0, 2, 5],
+      [1, 1, 4],
+      [1, 11, 14],
+      [2, 0, 3],
+      [2, 12, 16],
+      [3, 12, 13]
+    ],
+    "reference": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/778.png"
   },
   {
     "name": "Artwork 6",
     "file": "text-art/art-06.txt",
-    "tone": "pikachu"
+    "tone": "pikachu",
+    "accent": "red",
+    "accents": [
+      [9, 17, 22],
+      [10, 4, 7],
+      [10, 17, 22],
+      [11, 4, 7],
+      [11, 18, 21]
+    ],
+    "reference": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/025.png"
   },
   {
     "name": "Artwork 7",
     "file": "text-art/art-07.txt",
-    "tone": "eevee"
+    "tone": "eevee",
+    "accent": "cream",
+    "accents": [
+      [19, 32, 35],
+      [20, 32, 38],
+      [20, 54, 56],
+      [21, 32, 40],
+      [21, 51, 54],
+      [22, 33, 54],
+      [23, 34, 53],
+      [24, 36, 50],
+      [25, 38, 47],
+      [26, 42, 45]
+    ],
+    "reference": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/133.png"
   },
   {
     "name": "Artwork 8",
     "file": "text-art/art-08.txt",
-    "tone": "green"
+    "tone": "green",
+    "accent": "dark-green",
+    "accents": [
+      [0, 32, 33],
+      [1, 31, 37],
+      [2, 18, 31],
+      [2, 32, 34],
+      [2, 35, 38],
+      [3, 16, 19],
+      [3, 24, 28],
+      [3, 31, 32],
+      [3, 34, 35],
+      [3, 36, 37],
+      [4, 14, 16],
+      [4, 21, 24],
+      [4, 35, 38],
+      [5, 35, 36],
+      [5, 37, 39],
+      [6, 35, 37],
+      [6, 38, 40],
+      [7, 36, 37],
+      [7, 39, 41],
+      [8, 37, 38],
+      [8, 40, 41],
+      [9, 36, 38],
+      [9, 40, 42],
+      [10, 32, 37],
+      [10, 40, 42],
+      [11, 40, 41],
+      [12, 38, 40],
+      [13, 37, 39]
+    ],
+    "reference": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/001.png"
   },
   {
     "name": "Artwork 9",
     "file": "text-art/art-09.txt",
-    "tone": "lavender"
+    "tone": "gray",
+    "accent": "purple",
+    "accents": [
+      [14, 23, 27],
+      [14, 43, 47],
+      [15, 23, 24],
+      [15, 26, 28],
+      [15, 43, 44],
+      [15, 46, 48],
+      [16, 23, 27],
+      [16, 43, 48]
+    ],
+    "reference": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/677.png"
   },
   {
     "name": "Artwork 10",
     "file": "text-art/art-10.txt",
-    "tone": "purple"
+    "tone": "gray",
+    "accent": "purple",
+    "accents": [
+      [10, 5, 9],
+      [11, 2, 11],
+      [12, 1, 13],
+      [13, 0, 6],
+      [13, 7, 15],
+      [14, 0, 5],
+      [14, 9, 17],
+      [15, 0, 5],
+      [15, 10, 18],
+      [16, 0, 6],
+      [16, 11, 19],
+      [17, 1, 7],
+      [17, 12, 21],
+      [18, 1, 8],
+      [18, 13, 25],
+      [19, 2, 9],
+      [19, 13, 25],
+      [20, 3, 12],
+      [20, 14, 25],
+      [21, 4, 25],
+      [22, 5, 25],
+      [23, 7, 18],
+      [23, 19, 25],
+      [24, 8, 18],
+      [24, 21, 25],
+      [25, 10, 18],
+      [26, 12, 18]
+    ],
+    "reference": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/150.png"
   },
   {
     "name": "Artwork 11",
     "file": "text-art/art-11.txt",
-    "tone": "pink"
+    "tone": "lavender",
+    "accent": "black",
+    "accents": [
+      [3, 21, 23],
+      [4, 20, 24],
+      [4, 29, 31],
+      [5, 22, 32]
+    ],
+    "reference": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/132.png"
   },
   {
     "name": "Artwork 12",
     "file": "text-art/art-12.txt",
-    "tone": "sky"
+    "tone": "gray",
+    "accent": "black",
+    "accents": [
+      [11, 2, 3],
+      [12, 1, 4],
+      [12, 13, 15],
+      [13, 1, 5],
+      [13, 12, 17],
+      [14, 2, 3],
+      [14, 12, 17],
+      [15, 13, 16]
+    ],
+    "reference": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/351.png"
   },
   {
     "name": "Artwork 13",
     "file": "text-art/art-13.txt",
-    "tone": "green"
+    "tone": "tan",
+    "accent": "green",
+    "accents": [
+      [15, 23, 27],
+      [15, 31, 36],
+      [16, 19, 24],
+      [16, 25, 33],
+      [16, 34, 39],
+      [17, 17, 40],
+      [18, 17, 39],
+      [19, 20, 29],
+      [19, 30, 38]
+    ],
+    "reference": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/722.png"
   }
 ]
