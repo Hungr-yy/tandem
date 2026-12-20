@@ -9,7 +9,7 @@ This frontend adapts card, button and dark-theme presentation from **Jellyfin We
 - [dark/theme.css](https://github.com/jellyfin/jellyfin-web/blob/f4b8aa0ed4c5b571a3a6cc3bb027bb8ecebe5b68/src/themes/dark/theme.css): background, text and action colors.
 - [emby-button.scss](https://github.com/jellyfin/jellyfin-web/blob/f4b8aa0ed4c5b571a3a6cc3bb027bb8ecebe5b68/src/elements/emby-button/emby-button.scss): action-button presentation.
 - [emby-input.scss](https://github.com/jellyfin/jellyfin-web/blob/f4b8aa0ed4c5b571a3a6cc3bb027bb8ecebe5b68/src/elements/emby-input/emby-input.scss): the selectable media URL field.
-- [fonts.noto.scss](https://github.com/jellyfin/jellyfin-web/blob/f4b8aa0ed4c5b571a3a6cc3bb027bb8ecebe5b68/src/styles/fonts.noto.scss) and [site.scss](https://github.com/jellyfin/jellyfin-web/blob/f4b8aa0ed4c5b571a3a6cc3bb027bb8ecebe5b68/src/styles/site.scss): font stack and line height. No font binaries are copied.
+- [fonts.noto.scss](https://github.com/jellyfin/jellyfin-web/blob/f4b8aa0ed4c5b571a3a6cc3bb027bb8ecebe5b68/src/styles/fonts.noto.scss) and [site.scss](https://github.com/jellyfin/jellyfin-web/blob/f4b8aa0ed4c5b571a3a6cc3bb027bb8ecebe5b68/src/styles/site.scss): font stack and line height. No font binaries are copied from Jellyfin.
 
 Jellyfin Web is licensed under the GNU General Public License, version 2. The unchanged full license is in `LICENSE` and `static/licenses/Jellyfin-GPL-2.0.txt`. The upstream files inspected do not contain additional file-level copyright notices; Jellyfin contributors retain their rights in the upstream work.
 
@@ -33,11 +33,15 @@ The theme is imported as a pinned Hugo module. Its base layout, head, compiled C
 
 These notices are also copied into the generated site. No KaTeX, Mermaid, Chart.js, Fuse, image-zoom or Jellyfin client library is loaded by this homepage.
 
-## Pokémon ASCII art
+## DejaVu Sans
 
-The signed Pikachu, Eevee and Meowth drawings in `assets/ascii/` are by **Joan G. Stark (jgs)**, copyright 1996-2001. They were retrieved from her [archived gallery](https://asciiart.website/mirrors/jgs/www.geocities.com/SoHo/7373/crtoon2.html#pikachu). Her [guidelines](https://www.oocities.org/SoHo/7373/please.htm) permit personal use and adaptations with the signature retained; commercial use is excluded.
+`static/fonts/pokemon-braille.woff2` is a subset of [DejaVu Sans](https://dejavu-fonts.github.io/) containing the Unicode Braille range U+2800–U+28FF. It provides consistent fixed-width Braille glyphs across browsers without substituting any artwork characters. The upstream font copyright and license notices are retained in [static/licenses/DejaVu-Fonts.txt](static/licenses/DejaVu-Fonts.txt).
 
-On 2026-12-20, the intact signed drawings were placed into small scenes with original ASCII trees, stars, ground, water, moon and a traveller. Colour was added with CSS spans without changing the underlying ASCII characters. This decorative artwork is **separately copyrighted and excluded from the code's GPL/MIT licenses**. Sources and terms are also distributed in `static/licenses/Pokemon-ASCII.txt`.
+## Pokémon text art
+
+The 13 drawings in `assets/text-art/art-01.txt` through `art-13.txt` were supplied directly by the site owner. Their original authors and source URLs were not specified. The supplied Unicode characters, spacing, signatures and line breaks are retained; CSS adds colour without changing the source text.
+
+Pokémon characters belong to their respective rights holders. The text artwork is **excluded from the code's GPL/MIT licenses**; no independent artwork reuse license was supplied or is granted by this repository. The provenance notice is also distributed in `static/licenses/Pokemon-Text-Art.txt`.
 
 ## Pokémon 4Ever poster
 

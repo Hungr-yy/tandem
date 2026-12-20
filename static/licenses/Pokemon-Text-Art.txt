@@ -1,0 +1,13 @@
+Pokemon text artwork supplied by the site owner
+
+The site owner supplied these 13 drawings directly for Tandem:
+  assets/text-art/art-01.txt through assets/text-art/art-13.txt
+
+Original authors and source URLs were not specified. Any supplied signatures
+remain part of the drawings. The UTF-8 files preserve the supplied Unicode
+characters, including Braille patterns, spacing and line breaks. Colour is
+applied through CSS without changing the source text.
+
+Pokemon characters belong to their respective rights holders. The artwork
+is excluded from this repository's GPL-2.0 and MIT code licenses. No independent
+artwork reuse license was supplied or is granted by this notice.

@@ -1,104 +1,67 @@
 [
   {
-    "name": "Pikachu on the trail",
-    "file": "ascii/pikachu-trail.txt",
-    "regions": [
-      {
-        "x": 0,
-        "y": 0,
-        "width": 43,
-        "height": 3,
-        "tone": "sky"
-      },
-      {
-        "x": 4,
-        "y": 8,
-        "width": 25,
-        "height": 13,
-        "tone": "pikachu"
-      },
-      {
-        "x": 32,
-        "y": 15,
-        "width": 5,
-        "height": 5,
-        "tone": "trainer"
-      },
-      {
-        "x": 32,
-        "y": 15,
-        "width": 5,
-        "height": 1,
-        "tone": "cap"
-      }
-    ]
+    "name": "Artwork 1",
+    "file": "text-art/art-01.txt",
+    "tone": "pikachu"
   },
   {
-    "name": "Eevee in the clearing",
-    "file": "ascii/eevee-clearing.txt",
-    "regions": [
-      {
-        "x": 0,
-        "y": 0,
-        "width": 43,
-        "height": 2,
-        "tone": "sky"
-      },
-      {
-        "x": 17,
-        "y": 9,
-        "width": 22,
-        "height": 12,
-        "tone": "eevee"
-      },
-      {
-        "x": 17,
-        "y": 13,
-        "width": 22,
-        "height": 5,
-        "tone": "cream"
-      },
-      {
-        "x": 4,
-        "y": 12,
-        "width": 3,
-        "height": 2,
-        "tone": "flower"
-      }
-    ]
+    "name": "Artwork 2",
+    "file": "text-art/art-02.txt",
+    "tone": "pink"
   },
   {
-    "name": "Meowth by moonlight",
-    "file": "ascii/meowth-moonlight.txt",
-    "regions": [
-      {
-        "x": 0,
-        "y": 0,
-        "width": 43,
-        "height": 6,
-        "tone": "sky"
-      },
-      {
-        "x": 1,
-        "y": 8,
-        "width": 27,
-        "height": 12,
-        "tone": "cream"
-      },
-      {
-        "x": 12,
-        "y": 8,
-        "width": 7,
-        "height": 3,
-        "tone": "gold"
-      },
-      {
-        "x": 0,
-        "y": 22,
-        "width": 43,
-        "height": 1,
-        "tone": "water"
-      }
-    ]
+    "name": "Artwork 3",
+    "file": "text-art/art-03.txt",
+    "tone": "pikachu"
+  },
+  {
+    "name": "Artwork 4",
+    "file": "text-art/art-04.txt",
+    "tone": "purple"
+  },
+  {
+    "name": "Artwork 5",
+    "file": "text-art/art-05.txt",
+    "tone": "cream"
+  },
+  {
+    "name": "Artwork 6",
+    "file": "text-art/art-06.txt",
+    "tone": "pikachu"
+  },
+  {
+    "name": "Artwork 7",
+    "file": "text-art/art-07.txt",
+    "tone": "eevee"
+  },
+  {
+    "name": "Artwork 8",
+    "file": "text-art/art-08.txt",
+    "tone": "green"
+  },
+  {
+    "name": "Artwork 9",
+    "file": "text-art/art-09.txt",
+    "tone": "lavender"
+  },
+  {
+    "name": "Artwork 10",
+    "file": "text-art/art-10.txt",
+    "tone": "purple"
+  },
+  {
+    "name": "Artwork 11",
+    "file": "text-art/art-11.txt",
+    "tone": "pink"
+  },
+  {
+    "name": "Artwork 12",
+    "file": "text-art/art-12.txt",
+    "tone": "sky"
+  },
+  {
+    "name": "Artwork 13",
+    "file": "text-art/art-13.txt",
+    "tone": "green"
   }
 ]

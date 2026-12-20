@@ -185,36 +185,52 @@ body {
   padding: 1rem 2rem 1.25rem;
   overflow: hidden;
 }
-.pokemon-gallery { width: fit-content; margin-left: auto; }
-.pokemon-scenes { width: 43ch; font: 400 clamp(0.625rem, 0.95vw, 0.75rem)/1.1 ui-monospace, monospace; }
+/* Bundled Braille glyphs keep every pasted column the same width on all systems. */
+@font-face {
+  font-family: "Tandem Text Art";
+  src: url("../fonts/pokemon-braille.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+2800-28FF;
+}
+.pokemon-gallery { width: min(100%, 32.5rem); margin-left: auto; }
+.pokemon-scenes { position: relative; height: clamp(16rem, 65vw, 22rem); overflow: auto; }
+.ascii-scene { position: absolute; inset: 0; }
 .ascii-scene[hidden] { display: none; }
 .pokemon-ascii {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: max-content;
+  max-width: none;
   margin: 0;
   padding: 0;
   border: 0;
   background: none;
   color: #56635b;
-  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
-  font-size: clamp(0.625rem, 0.95vw, 0.75rem);
+  font-family: "Tandem Text Art", "DejaVu Sans", monospace;
+  /* The first drawing also fits a phone before JavaScript loads. */
+  font-size: min(18px, calc((100vw - 3rem) / 22));
   font-weight: 400;
   font-style: normal;
   font-variant-ligatures: none;
-  line-height: 1.1;
+  line-height: 1;
   letter-spacing: 0;
   white-space: pre;
   overflow-wrap: normal;
+  word-break: normal;
+  transform-origin: bottom right;
   tab-size: 4;
 }
-.ascii-tone-scenery { color: #658e73; }
 .ascii-tone-sky { color: #82a8bf; }
 .ascii-tone-pikachu { color: #d6b854; }
 .ascii-tone-eevee { color: #c49a70; }
 .ascii-tone-cream { color: #c7b995; }
-.ascii-tone-trainer { color: #879fbf; }
-.ascii-tone-cap { color: #bf7474; }
-.ascii-tone-flower { color: #b890b7; }
-.ascii-tone-gold { color: #c6ac58; }
-.ascii-tone-water { color: #659ba8; }
+.ascii-tone-pink { color: #d39bb8; }
+.ascii-tone-purple { color: #a78acb; }
+.ascii-tone-lavender { color: #b7a6d1; }
+.ascii-tone-green { color: #8bbca1; }
 .ascii-next {
   display: block;
   appearance: auto;
@@ -235,9 +251,6 @@ body {
 @media (max-width: 600px) {
   .pokemon-background { margin-top: 0; padding-inline: 1rem; }
   .pokemon-gallery { margin-inline: auto; }
-}
-@media (max-width: 340px) {
-  .pokemon-scenes, .pokemon-ascii { font-size: 0.5625rem; }
 }
 a:focus-visible,
 button:focus-visible,

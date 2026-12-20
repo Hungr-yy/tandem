@@ -41,13 +41,13 @@ The canonical URL is **https://Hungr-yy.github.io/tandem/**. Hugo-generated and 
 
 Set the repository's Pages source to **GitHub Actions**. To publish a change, push the reviewed version, then manually run **Deploy site**.
 
-## Decorative ASCII
+## Decorative text art
 
-The title is plain text in the site's existing font stack. The coloured background scenes at the bottom use signed, classic Pikachu, Eevee and Meowth ASCII drawings by Joan G. Stark, placed in simple Kanto settings. The classic beveled **next art** button cycles through them on click, with no autoplay. The first scene remains visible without JavaScript.
+The title is plain text in the site's existing font stack. The coloured background at the bottom cycles through 13 Pokémon text drawings supplied by the site owner. The classic beveled **next art** button advances on click, with no autoplay. The first drawing remains visible without JavaScript.
 
-The scene files live in `assets/ascii/` and contain only printable ASCII characters and line breaks. `data/ascii_scenes.json` sets their order, names and colour regions. Hugo wraps escaped text runs in coloured spans inside `<pre>`; no image or canvas is used. The artwork is hidden from screen readers, while the button announces the newly selected scene. Each complete scene fits narrow screens.
+The UTF-8 source files are `assets/text-art/art-01.txt` through `art-13.txt`; `data/ascii_scenes.json` controls the carousel. Preserve the supplied Unicode characters, including Braille patterns, spacing, signatures and line breaks. Hugo renders escaped text inside `<pre>`, with colour applied through CSS. The decorative artwork is hidden from screen readers, while the button announces the selected drawing.
 
-Artist sources and personal-use terms are preserved in `static/licenses/Pokemon-ASCII.txt`. Keep the `jgs` signatures when editing the scenes.
+The original authors and sources were not specified. Provenance is recorded in `static/licenses/Pokemon-Text-Art.txt`; the artwork is excluded from the frontend code's GPL/MIT licenses.
 
 ## Reuse and licenses
 

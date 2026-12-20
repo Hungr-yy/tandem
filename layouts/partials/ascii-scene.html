@@ -1,23 +1,2 @@
-{{- /* Colour runs wrap escaped characters without changing the ASCII text. */ -}}
-{{- $scene := . -}}
-{{- $art := (resources.Get $scene.file).Content | strings.TrimSuffix "\n" -}}
-<pre class="pokemon-ascii">{{- range $row, $line := split $art "\n" -}}
-  {{- $run := "" -}}
-  {{- $previousTone := "scenery" -}}
-  {{- range $column, $character := split $line "" -}}
-    {{- $tone := "scenery" -}}
-    {{- range $scene.regions -}}
-      {{- if and (ge $column (int .x)) (lt $column (add (int .x) (int .width))) (ge $row (int .y)) (lt $row (add (int .y) (int .height))) -}}
-        {{- $tone = .tone -}}
-      {{- end -}}
-    {{- end -}}
-    {{- if and $run (ne $tone $previousTone) -}}
-      <span class="ascii-tone-{{ $previousTone }}">{{ $run }}</span>
-      {{- $run = "" -}}
-    {{- end -}}
-    {{- $run = print $run $character -}}
-    {{- $previousTone = $tone -}}
-  {{- end -}}
-  {{- with $run -}}<span class="ascii-tone-{{ $previousTone }}">{{ . }}</span>{{- end -}}
-  {{- "\n" -}}
-{{- end -}}</pre>
+{{- /* Render the supplied UTF-8 text unchanged; HTML escaping stays enabled. */ -}}
+<pre class="pokemon-ascii ascii-tone-{{ .tone }}">{{ (resources.Get .file).Content }}</pre>
