@@ -1,1 +1,15 @@
-{{- /* Intentionally empty: no footer content on the movie shelf. */ -}}
+{{- /* Decorative, real ASCII text. Artist signatures and rights are retained.
+  See static/licenses/Pokemon-ASCII.txt. Do not render with safeHTML. */ -}}
+<footer class="pokemon-background">
+  <div class="pokemon-gallery" data-ascii-gallery>
+    <div id="pokemon-scenes" class="pokemon-scenes" aria-hidden="true">
+      {{- range $index, $scene := hugo.Data.ascii_scenes }}
+        <div class="ascii-scene" data-ascii-scene data-scene-name="{{ $scene.name }}"{{ if $index }} hidden{{ end }}>
+          {{ partial "ascii-scene.html" $scene }}
+        </div>
+      {{- end }}
+    </div>
+    <button class="ascii-next" type="button" data-next-ascii aria-controls="pokemon-scenes" hidden>next art</button>
+    <span class="visually-hidden" data-ascii-status role="status" aria-live="polite" aria-atomic="true"></span>
+  </div>
+</footer>

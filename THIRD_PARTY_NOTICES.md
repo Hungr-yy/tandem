@@ -33,6 +33,12 @@ The theme is imported as a pinned Hugo module. Its base layout, head, compiled C
 
 These notices are also copied into the generated site. No KaTeX, Mermaid, Chart.js, Fuse, image-zoom or Jellyfin client library is loaded by this homepage.
 
+## Pokémon ASCII art
+
+The signed Pikachu, Eevee and Meowth drawings in `assets/ascii/` are by **Joan G. Stark (jgs)**, copyright 1996-2001. They were retrieved from her [archived gallery](https://asciiart.website/mirrors/jgs/www.geocities.com/SoHo/7373/crtoon2.html#pikachu). Her [guidelines](https://www.oocities.org/SoHo/7373/please.htm) permit personal use and adaptations with the signature retained; commercial use is excluded.
+
+On 2026-12-20, the intact signed drawings were placed into small scenes with original ASCII trees, stars, ground, water, moon and a traveller. Colour was added with CSS spans without changing the underlying ASCII characters. This decorative artwork is **separately copyrighted and excluded from the code's GPL/MIT licenses**. Sources and terms are also distributed in `static/licenses/Pokemon-ASCII.txt`.
+
 ## Pokémon 4Ever poster
 
 `static/images/pokemon-4ever.jpg` is the low-resolution Japanese theatrical poster from [Wikipedia's file page](https://en.wikipedia.org/wiki/File:Pokemon-4ever-poster.jpg), used to identify the user-requested real-film placeholder. The poster is copyrighted, non-free artwork and is **excluded from this frontend's GPL and MIT licenses**. Its source and rights notice are retained in `static/licenses/Pokemon-4Ever-poster.txt`. No movie media file or playback/download URL is included.

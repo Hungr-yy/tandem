@@ -41,8 +41,16 @@ The canonical URL is **https://Hungr-yy.github.io/tandem/**. Hugo-generated and 
 
 Set the repository's Pages source to **GitHub Actions**. To publish a change, push the reviewed version, then manually run **Deploy site**.
 
+## Decorative ASCII
+
+The title is plain text in the site's existing font stack. The coloured background scenes at the bottom use signed, classic Pikachu, Eevee and Meowth ASCII drawings by Joan G. Stark, placed in simple Kanto settings. The classic beveled **next art** button cycles through them on click, with no autoplay. The first scene remains visible without JavaScript.
+
+The scene files live in `assets/ascii/` and contain only printable ASCII characters and line breaks. `data/ascii_scenes.json` sets their order, names and colour regions. Hugo wraps escaped text runs in coloured spans inside `<pre>`; no image or canvas is used. The artwork is hidden from screen readers, while the button announces the newly selected scene. Each complete scene fits narrow screens.
+
+Artist sources and personal-use terms are preserved in `static/licenses/Pokemon-ASCII.txt`. Keep the `jgs` signatures when editing the scenes.
+
 ## Reuse and licenses
 
 The card/button/dark-theme styling adapts Jellyfin Web v10.10.7. This frontend's code is distributed under GPL-2.0; see `LICENSE` and `THIRD_PARTY_NOTICES.md` for exact upstream files, modifications and retained MIT dependency notices. The Pokémon poster is a separate copyrighted image, not GPL-licensed code; its source and rights notice are in `static/licenses/Pokemon-4Ever-poster.txt`.
 
-The production build includes `source/tandem-source.tar.gz`, with the project source, build scripts, licenses and vendored Blowfish sources. It is also advertised in the HTML head. No editing instructions, attribution screen, branding, or additional application screens are rendered on the homepage.
+The production build includes `source/tandem-source.tar.gz`, with the project source, build scripts, licenses and vendored Blowfish sources. It is also advertised in the HTML head. No editing instructions, attribution screen or additional application screens are rendered on the homepage.
